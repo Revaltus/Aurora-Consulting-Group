@@ -146,14 +146,6 @@ Executive Assistant to CEO
 photo: image-2.png
 Consultant
 
-### Haydee Lamberty-Rodriguez
-photo: haydee-lamberty-rodriguez-avatar.svg
-Team Member (listed on LinkedIn company page)
-
-### Maureen Lykins
-photo: maureen-lykins-avatar.svg
-Team Member (listed on LinkedIn company page)
-
 <!-- block: cta-banner | variant: image-bg | image: cpa-team-handshake.jpg | alt: "CPA and business owner shaking hands after a consultation meeting" | query: "business handshake professional consultation" -->
 ## Ready to meet the team handling your books
 
