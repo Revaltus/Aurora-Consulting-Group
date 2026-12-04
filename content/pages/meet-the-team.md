@@ -115,6 +115,45 @@ A: The team focuses on professionals and consultants, technology companies, nonp
 **Q: Is Aurora Consulting Group a fully remote firm?**
 A: Yes, the team operates fully remote with custom digital workflows for each client, built to be as responsive as an in-house department while working entirely through secure, cloud-based systems.
 
+<!-- block: team-grid | variant: gallery -->
+## Meet our team
+
+### Sandra L. Koch
+photo: image-1.png
+CEO - Founder
+
+### Connor Brooks
+photo: Connor-B.jpg
+Client Controller
+
+### Andrea Dunigan
+photo: Andrea-D.jpg
+Client CFO
+
+### Alannah Dunkle
+photo: Alannah-D.jpg
+Client Service Manager
+
+### Annette Shuler
+photo: Annette-S.jpg
+Business Support & Operations Coordinator
+
+### Cedar Gonzalez
+photo: Cedar-G.jpg
+Executive Assistant to CEO
+
+### Mary West, EA
+photo: image-2.png
+Consultant
+
+### Haydee Lamberty-Rodriguez
+photo: haydee-lamberty-rodriguez-avatar.svg
+Team Member (listed on LinkedIn company page)
+
+### Maureen Lykins
+photo: maureen-lykins-avatar.svg
+Team Member (listed on LinkedIn company page)
+
 <!-- block: cta-banner | variant: image-bg | image: cpa-team-handshake.jpg | alt: "CPA and business owner shaking hands after a consultation meeting" | query: "business handshake professional consultation" -->
 ## Ready to meet the team handling your books
 
