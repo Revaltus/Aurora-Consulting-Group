@@ -9,7 +9,7 @@ image: real-estate-investors-planning-meeting-january.jpg
 image_alt: "Business owners reviewing financial reports with an advisor at a conference table during an annual planning meeting"
 tags: ["Annual planning", "Owner pay", "Business goals", "Year-end"]
 meta_title: "January Business Planning Meeting: Agenda for Owners"
-meta_description: "Use this year-end business owner meeting agenda in January: review last year, set measurable goals, discuss owner pay, and leave with a written action list."
+meta_description: "Use this meeting agenda in January: review last year, set measurable goals, discuss owner pay, and leave with a written action list."
 target_keyword: "year-end business owner meeting"
 secondary_keywords: ["owner compensation and distributions", "business partner annual review", "annual business planning meeting", "business goals checklist for owners", "year-end planning meeting agenda"]
 canonical_url: https://auroracgllc.com/resources/the-meeting-business-owners-must-have-to-kick-off-the-new-ye
