@@ -1,14 +1,13 @@
 ---
 title: "The most important meeting for business partners to have in January"
 slug: the-meeting-business-owners-must-have-to-kick-off-the-new-ye
-date: 2026-12-28
+date: 2027-01-01
 content_type: blog
 author: "Sandra L. Koch"
 excerpt: "Before tax season fills your calendar, set aside two hours to review last year, set measurable goals, talk through owner pay, and leave with a written action list. Here is a simple agenda for business owners."
 image: real-estate-investors-planning-meeting-january.jpg
 image_alt: "Business owners reviewing financial reports with an advisor at a conference table during an annual planning meeting"
 tags: ["Annual planning", "Owner pay", "Business goals", "Year-end"]
-categories: [c-d4b912]
 meta_title: "January Business Planning Meeting: Year-End Agenda for Owners"
 meta_description: "Use this year-end business owner meeting agenda in January: review last year, set measurable goals, discuss owner pay, and leave with a written action list."
 target_keyword: "year-end business owner meeting"
