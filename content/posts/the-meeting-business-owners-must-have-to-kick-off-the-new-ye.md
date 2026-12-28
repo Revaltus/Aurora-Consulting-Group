@@ -1,5 +1,5 @@
 ---
-title: "Your January Business Planning Meeting: A Year-End Agenda for Owners"
+title: "The most important meeting for business partners to have in January"
 slug: the-meeting-business-owners-must-have-to-kick-off-the-new-ye
 date: 2026-12-28
 content_type: blog
