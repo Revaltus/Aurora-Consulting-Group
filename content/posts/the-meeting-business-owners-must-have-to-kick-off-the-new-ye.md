@@ -1,129 +1,126 @@
 ---
-title: "The January meeting every Visalia real estate investor should schedule"
+title: "How to Run a Year-End Business Owner Meeting: A January Planning Agenda"
 slug: the-meeting-business-owners-must-have-to-kick-off-the-new-ye
 date: 2026-12-28
 content_type: blog
 author: "Sandra L. Koch"
-excerpt: "Before tax season fills your calendar, block two hours to review each property, set targets, settle owner pay, and leave with a written action list. Here is the agenda, built for Visalia real estate investors."
+excerpt: "Before tax season fills your calendar, block two hours to review last year, set measurable targets, talk through owner pay, and leave with a written action list. Here is a simple agenda for business owners."
 image: real-estate-investors-planning-meeting-january.jpg
-image_alt: "Two business owners reviewing financial reports with an advisor at a conference table during an annual planning meeting"
-tags: ["Annual planning", "Real estate investors", "Owner distributions", "Visalia"]
+image_alt: "Business owners reviewing financial reports with an advisor at a conference table during an annual planning meeting"
+tags: ["Annual planning", "Owner pay", "Business goals", "Year-end"]
 categories: [c-d4b912]
-meta_title: "Year-End Business Owner Meeting for Real Estate Investors"
-meta_description: "A year-end business owner meeting agenda for Visalia real estate investors: review each property, set targets, settle owner pay, and leave with an action list."
+meta_title: "Year-End Business Owner Meeting: A January Planning Agenda"
+meta_description: "A year-end business owner meeting agenda: review last year, set measurable targets, talk through owner pay, and leave with a written action list."
 target_keyword: "year-end business owner meeting"
-secondary_keywords: ["owner compensation and distributions", "business partner annual review", "annual business planning meeting", "business goals checklist for owners", "year-end business owner meeting for Real Estate Investors"]
+secondary_keywords: ["owner compensation and distributions", "business partner annual review", "annual business planning meeting", "business goals checklist for owners", "year-end planning meeting agenda"]
 canonical_url: https://auroracgllc.com/resources/the-meeting-business-owners-must-have-to-kick-off-the-new-ye
 schema_markup: "FAQPage"
-answer_block: "A year-end business owner meeting is a structured two-hour session held in early January to review last year's results, set measurable targets, decide owner pay and distributions, and leave with a written action list. For real estate investors, the review happens property by property, and the distribution is based on cash after debt service and reserves rather than the bank balance."
+answer_block: "A year-end business owner meeting is a structured two-hour session held in early January to review last year's results, set measurable targets, talk through owner pay and distributions, and leave with a written action list. It works best before tax season begins, while decisions can still shape the year."
 ---
-Real estate investors in Visalia tend to make their biggest money decisions one phone call at a time. A refinance quote on a Tuesday. A draw to cover a down payment. A roof replaced in September with no plan for how it gets booked. None of it is reckless, but nobody is looking at the whole picture while it happens. One structured meeting in early January fixes that, and it works best before tax season fills your calendar and your CPA's.
+Business owners make many of their biggest decisions one conversation at a time. A financing offer on a Tuesday. A draw to cover a personal expense. A major purchase in September. Each choice makes sense in the moment, and it also helps to step back and look at the whole picture. One structured meeting in early January gives you that view, and it works best before tax season fills your calendar and ours.
 
-This is the agenda we would run with you, written for people who own rentals, flips, or a mix of both across Tulare, Kings, Fresno, and Kern counties.
+This is the agenda our team suggests, written for owners of any kind of business. It is general information, not tax or legal advice, so bring your own questions to your advisors.
 
 ## Why the meeting belongs in early January
 
-By the first week of January the year is closed, so the numbers are real. The new year is still wide open, so decisions still change the outcome. That window shrinks fast. The final federal estimated payment for the prior year is due January 15, 1099s are due January 31, and once return preparation starts in February, conversations shift from planning to filing.
+By the first week of January the year is closed, so the numbers are final. The new year is still wide open, so your decisions can still shape the results. Some federal deadlines also fall in January, such as the final estimated tax payment for the prior year and certain information-return filings, so confirm the current dates on IRS.gov before you meet. Once return preparation begins in February, conversations naturally shift from planning to filing.
 
-A meeting in January also gives you something a February tax appointment cannot: time to act. You can adjust a monthly draw, line up a cost segregation study before a spring closing, or decide to consolidate an LLC while the year is young. The [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is a good place to confirm filing dates, and the [SBA's business planning guide](https://www.sba.gov/business-guide/plan-your-business) is a useful companion for the goal-setting half of the meeting.
+A January meeting gives you time to act. You can adjust a monthly draw, plan a purchase, or revisit how your business is organized while the year is young. The [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is a good place to confirm filing dates and current guidance, and the [SBA's business planning guide](https://www.sba.gov/business-guide/plan-your-business) is a useful companion for the goal-setting half of the meeting.
 
-## What to bring so the meeting runs two hours, not four
+## What to bring so the meeting runs smoothly
 
-The meeting goes well or badly depending on the packet. Gather these before anyone sits down:
+A little preparation makes the time more valuable. Gather these before everyone sits down:
 
-- A year-end profit and loss statement and balance sheet, broken out by property. If your books are not tracked by property, that is the first action item.
-- Your rent roll with lease end dates, current rents, and any tenant in arrears.
-- Loan statements showing rate, maturity date, and any balloon or adjustable-rate reset.
-- Property tax bills, insurance renewal dates, and the premium for each policy.
-- A list of every repair and improvement over $2,500 last year, with invoices.
+- A year-end profit and loss statement and balance sheet.
+- Reconciled bank and credit card statements.
+- Summaries of what customers owe you and what you owe vendors.
+- Loan and credit line statements, with terms and maturity dates.
+- Insurance renewal dates and policy summaries.
+- A list of major purchases and equipment from last year.
 - Your current depreciation schedule and last year's filed return.
-- An entity chart showing which LLC or corporation holds which property.
+- An entity chart showing each business entity and who owns it.
 
-Reconciled books matter most. A bank balance that does not match the ledger turns a planning meeting into a cleanup session, and cleanup belongs in December.
+Reconciled books make the biggest difference. When the ledger and the bank statements agree, your time goes to decisions rather than cleanup.
 
 ## The agenda, with times
 
-Here is the format. It fits in two hours with a short break, and every segment ends with something written down.
+Here is a format that fits in about two hours with a short break. Every segment ends with something written down.
 
 | Segment | Minutes | Question it answers |
 |---|---|---|
-| Review last year | 30 | What did each property actually earn? |
+| Review last year | 30 | What did each part of the business earn? |
 | Set this year's targets | 25 | What numbers do we want in 12 months? |
-| Owner pay and distributions | 25 | How much can you take, and how? |
-| Structure and major purchases | 20 | Does the setup still fit the portfolio? |
+| Owner pay and distributions | 25 | How should owner pay be handled? |
+| Structure and major purchases | 20 | Does the setup still fit the business? |
 | Written action list | 20 | Who does what, by when? |
 
-If you own with a partner or spouse, both of you attend. Decisions about pay and structure made by one person tend to unravel in the next conversation.
+If you own with a partner or spouse, we suggest both of you attend, so decisions about pay and structure are shared from the start.
 
-## Review last year property by property
+## Review last year, one piece at a time
 
-Portfolio totals hide problems. Walk each property through the same few lines: gross rent, vacancy days, operating expenses, net operating income, debt service, and cash left after both.
+Totals can hide useful details. Walk through the same few lines for each service line, product, location, or entity: revenue, direct costs, operating expenses, profit, and the cash left after debt payments.
 
-![Exterior of a small multi-unit rental building, the kind of property reviewed line by line in a year-end owner meeting](/content-assets/rental-property-fourplex-exterior.jpg)
+Imagine, hypothetically, a business whose overall profit looks healthy. Looking one level deeper, one service line might be carrying the results while another needs attention. Those are different questions with different answers, and a combined statement can blur them.
 
-Picture an investor with a fourplex near Mooney Boulevard, two single-family rentals in Hanford, and a duplex in Bakersfield. The portfolio shows a healthy profit. Property by property, the Hanford house with the new tenant turnover collected $24,000 in rent and spent $9,500 on a roof, and the Bakersfield duplex sat vacant 47 days. Those are two different problems with two different fixes, and the combined profit and loss statement would never have shown them.
+This is also a good moment to review how last year's larger purchases were recorded. Some costs are deducted in the year they occur, while others are capitalized and depreciated over time. Your tax professional can explain how the rules apply to your situation, and IRS Publication 946, How to Depreciate Property, is a helpful general reference.
 
-This is also the moment to settle how last year's work was classified. A $9,500 roof replacement is generally a capital improvement that gets depreciated, while a $1,800 patch is a repair that is deducted now. Our post on [repairs vs capital improvements](/resources/understanding-the-difference-between-repairs-and-capital-imp) walks through the tests, and it is worth having your invoices sorted before this segment.
-
-Come out of this section with three facts per property: its net operating income, its cash after debt service, and the one thing that most hurt its results.
+Come out of this section with three takeaways for each piece of the business: how it performed, how much cash it produced, and the one factor that most shaped the result.
 
 ## Set targets you can check in July
 
-A goal like "grow the portfolio" cannot be reviewed at mid-year. A target like "close on one four-unit in Tulare County by June with a 7% cash-on-cash return" can. Aim for five to seven numbers, and make each one measurable:
+A goal like "grow the business" is hard to review at mid-year. A goal with a clear measure and a date is much easier. Aim for a handful of targets, and make each one measurable:
 
-- Occupancy per property, such as 96% or better.
-- Rent changes by lease date. If a property is covered by California's AB 1482 rent cap, confirm the allowable increase before you set the number.
-- A reserve target per door. Many owners land between $1,500 and $2,500 per unit for roofs, HVAC, and turnover.
-- Acquisition budget and the financing you expect to use.
-- Any loan maturing or resetting in the next 24 months, with a plan for each.
-- A tax set-aside amount, so April is not a cash event.
+- Revenue and margin goals for each service line or product.
+- A pricing review and the timing of any changes.
+- A cash reserve goal for slower months.
+- Hiring, equipment, or investment plans and how you expect to fund them.
+- Any loan or credit line that renews or resets in the next couple of years.
+- A tax set-aside approach, so tax time is planned rather than a surprise.
 
-Your Client CFO should bring a one-page forecast of what these targets do to cash flow. If the acquisition goal needs $90,000 in down payment and your cash after reserves is $55,000, you want to know that in January, not at the offer stage.
+Your Client CFO can bring a one-page forecast showing how these targets may affect cash flow. A forecast is an estimate, but it helps you see early whether your plans and your available cash line up.
 
 ## Settle owner pay and distributions in writing
 
-This is the segment owners most often skip, and it causes the most friction later. The answer depends on how your income is structured, so start by sorting it into buckets.
+Owner pay is an important topic, and it deserves a place on the agenda. How an owner is paid depends on how the business is structured. Sole proprietors and partners generally take draws, while an S corporation owner who works in the business generally needs to receive reasonable compensation through payroll, as the IRS describes in its guidance for S corporations. Your tax professional can help you apply that guidance to your facts.
 
-Rental income held in an LLC is generally not wages. You take distributions or draws, and there is no payroll or required salary. If you also run a property management company, a brokerage, or a flipping business, that income can be subject to self-employment tax. An owner of an S-corporation in that position needs a documented, reasonable salary before taking distributions. Mixing the two buckets is where Enrolled Agents earn their keep, because the IRS looks at the facts of each entity.
+Here is a simple framework for the conversation:
 
-Here is a simple method for deciding the draw:
+1. Start with projected cash after debt payments for the year.
+2. Set aside the reserves you want to build.
+3. Set aside estimated taxes, based on projections from your tax professional.
+4. What remains helps inform what may be available for owner pay.
 
-1. Start with projected cash after debt service for the year. In our example, $62,000.
-2. Subtract the reserve contribution: eight doors at $1,750 is $14,000.
-3. Subtract the tax set-aside your CPA models from projected taxable income, not from cash. Say $6,000.
-4. What remains, $42,000, is available for distribution. That is $3,500 a month.
+Then put the decision in writing: how much, how often, who receives it, and what would prompt a review, such as a major change in revenue or a loan reset. Your tax professional can also explain basis and how it relates to distributions. A written plan gives everyone the same expectations for the year.
 
-Then put it in writing: the monthly amount, who receives it, and what triggers a change, such as a vacancy over 60 days or a loan reset. Also ask your accountant to track basis in each entity so a distribution never exceeds what you have invested. A written policy turns pay from a mood into a plan.
+## Check whether your structure and plans still fit
 
-## Check whether your structure and purchases still fit
-
-Entity setups grow by accident. An LLC gets formed for each purchase, a new one is added after a lender asks, and five years later nobody remembers why. In California every LLC owes an $800 minimum franchise tax, so four LLCs cost $3,200 a year before a single return is prepared. That can be worth it for liability protection, and an attorney should weigh in on that part. It deserves a deliberate yes rather than a default.
+Businesses grow and change, and the way they are organized can change with them. Entities are often added along the way, and each one can carry its own filing requirements and fees. Keeping each one is a perfectly good choice when it serves a purpose. An attorney can weigh in on the legal side.
 
 Ask these questions out loud:
 
-- Does each entity hold property for a reason, or just by history?
-- Did you buy anything outside California last year? Out-of-state property can create separate registration and filing requirements, and our [multi-state and multi-entity clients](/industries/multi-state-multi-entity-businesses) run into this often.
-- Is any property a candidate for a cost segregation study? Bonus depreciation rules have shifted recently, so the placed-in-service date of each property matters. Our post on [cost segregation](/resources/cost-segregation-for-business-owners-how-to-benefit-whether) explains how it works.
-- Are you planning a major purchase, such as a truck, a renovation, or a new acquisition, that should be timed or financed a certain way?
+- Does each entity serve a clear purpose today?
+- Did you begin operating, hiring, or selling in a new state last year? That can create registration and filing requirements.
+- Are there equipment or property purchases where timing and depreciation matter? Tax rules change, so confirm current rules on IRS.gov or with your tax professional.
+- Are you planning a major purchase or expansion that should be timed or financed a certain way?
 
-Bring the lender and attorney into the follow-up, not this meeting. The goal here is to decide which questions to ask them.
+Your lender and attorney can join the follow-up. The goal of this meeting is to decide which questions to bring to them.
 
 ## Leave with an action list that has names and dates
 
 The last 20 minutes decide whether the meeting changes anything. Write every decision as a task with an owner and a due date, and send it that day. A good list looks like this:
 
-![Person writing an action list with names and due dates in a notebook after a planning meeting](/content-assets/written-action-list-planner.jpg)
+![Person writing an action list with owners and due dates in a notebook after a planning meeting](/content-assets/written-action-list-planner.jpg)
 
 | Action | Owner | Due |
 |---|---|---|
-| Split the Hanford roof invoice into capital and repair | Client Controller | Jan 17 |
-| Set up property-level tracking in QuickBooks Online | Client Controller | Jan 24 |
-| Set the $3,500 monthly draw and transfer schedule | Owner | Jan 31 |
-| Model cash impact of a June acquisition | Client CFO | Feb 7 |
-| Review entity count with attorney | Owner | Feb 28 |
-| Q1 check-in on targets | Client Service Manager | Apr 10 |
+| Confirm year-end books are reconciled | Client Controller | Week 1 |
+| Review how larger purchases were recorded | Client Controller | Week 2 |
+| Document the owner pay plan and schedule | Business owner | Week 3 |
+| Build a cash flow forecast for the new targets | Client CFO | Week 4 |
+| Review entity questions with your attorney | Business owner | Week 6 |
+| Quarterly check-in on targets | Client Service Manager | End of Q1 |
 
-Schedule the next check-in before you leave the room. A quarterly 45-minute review keeps the January targets alive through the busiest part of the year.
+Schedule the next check-in before you leave the room. A short quarterly review keeps the January targets alive through the busiest part of the year.
 
 ## Common Questions
 
@@ -141,4 +138,4 @@ Not too late, but less useful. Once return preparation begins, the agenda gets s
 
 ## Book your January meeting
 
-Aurora Consulting Group runs this meeting with Visalia investors as part of our Team of 3 model: a Client Service Manager keeps the calendar and the action list, a Client Controller prepares the property-level numbers, and a Client CFO models the targets and the draw. Mary West, EA, and our other Enrolled Agents bring IRS representation authority to the tax questions, and pricing is a fixed monthly fee with no annual contract. If you want a facilitator who arrives with your numbers already organized, [contact us](/contact) and we will find a time before busy season starts. You can also see how we work with [real estate investors](/industries/real-estate-investors) across Central California.
+Aurora Consulting Group runs this meeting with business owners as part of our Team of 3 model: a Client Service Manager keeps the calendar and the action list, a Client Controller prepares the numbers, and a Client CFO models the targets and cash flow. Our Enrolled Agents bring IRS representation authority to the tax questions, and pricing is a fixed monthly fee with no annual contract. If you would like a partner who arrives with your numbers already organized, [book your January planning meeting](/contact) and we will find a time before busy season starts.
