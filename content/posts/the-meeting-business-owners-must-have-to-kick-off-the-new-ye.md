@@ -1,22 +1,22 @@
 ---
-title: "How to Run a Year-End Business Owner Meeting: A January Planning Agenda"
+title: "Your January Business Planning Meeting: A Year-End Agenda for Owners"
 slug: the-meeting-business-owners-must-have-to-kick-off-the-new-ye
 date: 2026-12-28
 content_type: blog
 author: "Sandra L. Koch"
-excerpt: "Before tax season fills your calendar, block two hours to review last year, set measurable targets, talk through owner pay, and leave with a written action list. Here is a simple agenda for business owners."
+excerpt: "Before tax season fills your calendar, set aside two hours to review last year, set measurable goals, talk through owner pay, and leave with a written action list. Here is a simple agenda for business owners."
 image: real-estate-investors-planning-meeting-january.jpg
 image_alt: "Business owners reviewing financial reports with an advisor at a conference table during an annual planning meeting"
 tags: ["Annual planning", "Owner pay", "Business goals", "Year-end"]
 categories: [c-d4b912]
-meta_title: "Year-End Business Owner Meeting: A January Planning Agenda"
-meta_description: "A year-end business owner meeting agenda: review last year, set measurable targets, talk through owner pay, and leave with a written action list."
+meta_title: "January Business Planning Meeting: Year-End Agenda for Owners"
+meta_description: "Use this year-end business owner meeting agenda in January: review last year, set measurable goals, discuss owner pay, and leave with a written action list."
 target_keyword: "year-end business owner meeting"
 secondary_keywords: ["owner compensation and distributions", "business partner annual review", "annual business planning meeting", "business goals checklist for owners", "year-end planning meeting agenda"]
 canonical_url: https://auroracgllc.com/resources/the-meeting-business-owners-must-have-to-kick-off-the-new-ye
 schema_markup: "FAQPage"
 answer_block: "A year-end business owner meeting is a structured two-hour session held in early January to review last year's results, set measurable targets, talk through owner pay and distributions, and leave with a written action list. It works best before tax season begins, while decisions can still shape the year."
-faq_block: [{"question":"Who should attend a year-end business owner meeting?","answer":"Every owner or partner with a say in financial decisions, along with your accounting and advisory team. If a spouse shares in decisions about pay or financing, include them too. A bookkeeper or operations lead can join for the review segment, when the detailed numbers are discussed."},{"question":"How long does an annual business planning meeting take?","answer":"Plan on about two hours with a short break after the first hour. A simpler business may finish in less time. If the meeting runs much longer, it is often because the books were not yet reconciled or the packet was missing a few items, which is easy to fix next year."},{"question":"When is the best time to hold a year-end planning meeting?","answer":"Early January works well because the prior year is closed and the new year is still open. Decisions you make then can still shape results. Federal deadlines also fall in January, so check current dates on IRS.gov. Meeting later is still helpful, though timing-sensitive choices get harder to coordinate."},{"question":"What should I bring to the meeting?","answer":"Bring your year-end profit and loss statement and balance sheet, reconciled bank and credit card statements, loan and credit line terms, insurance renewal dates, a list of major purchases, your depreciation schedule, last year's filed return, and an entity chart. Having these ready lets the time go toward decisions."},{"question":"How should owner pay be discussed in the meeting?","answer":"Start by reviewing how your business is structured, since that shapes how owners are paid. Then look at projected cash, reserves, and estimated taxes, and document the amount, schedule, and review triggers. Your tax professional can explain how IRS guidance applies to your situation. This is general information, not tax advice."},{"question":"What makes a good business goal for the year?","answer":"A good goal has a clear measure and a date, so you can check progress at mid-year. Examples include revenue or margin goals by service line, a cash reserve target, and a plan for funding hiring or equipment. Aim for a handful of goals rather than a long list."},{"question":"What happens after the meeting?","answer":"Turn every decision into a task with an owner and a due date, and send the list the same day. Then schedule a short quarterly check-in to review progress against your targets. Regular follow-up keeps the plan active through the busiest months of the year."}]
+faq_block: [{"question":"Who should attend a year-end business owner meeting?","answer":"Every owner or partner with a say in financial decisions, along with your accounting and advisory team. If a spouse shares in decisions about pay or financing, include them too. A bookkeeper or operations lead can join for the review segment, when the detailed numbers are discussed."},{"question":"How long does an annual business planning meeting take?","answer":"Plan on about two hours with a short break after the first hour. A simpler business may finish in less time. If the meeting runs much longer, it is often because the books were not yet reconciled or the packet was missing a few items, which can be planned for next year."},{"question":"When is the best time to hold a year-end planning meeting?","answer":"Early January works well because the prior year is closed and the new year is still open. Decisions you make then can still shape results. Federal deadlines also fall in January, so check current dates on IRS.gov. Meeting later is still helpful, though timing-sensitive choices get harder to coordinate."},{"question":"What should I bring to the meeting?","answer":"Bring your year-end profit and loss statement and balance sheet, reconciled bank and credit card statements, loan and credit line terms, insurance renewal dates, a list of major purchases, your depreciation schedule, last year's filed return, and an entity chart. Having these ready lets the time go toward decisions."},{"question":"How should owner pay be discussed in the meeting?","answer":"Start by reviewing how your business is structured, since that shapes how owners are paid. Then look at projected cash, reserves, and estimated taxes, and document the amount, schedule, and review triggers. Your tax professional can explain how IRS guidance applies to your situation. This is general information, not tax advice."},{"question":"What makes a good business goal for the year?","answer":"A good goal has a clear measure and a date, so you can check progress at mid-year. Examples include revenue or margin goals by service line, a cash reserve target, and a plan for funding hiring or equipment. Aim for a handful of goals rather than a long list."},{"question":"What happens after the meeting?","answer":"Turn every decision into a task with an owner and a due date, and send the list the same day. Then schedule a short quarterly check-in to review progress against your targets. Regular follow-up keeps the plan active through the busiest months of the year."}]
 ---
 Business owners make many of their biggest decisions one conversation at a time. A financing offer on a Tuesday. A draw to cover a personal expense. A major purchase in September. Each choice makes sense in the moment, and it also helps to step back and look at the whole picture. One structured meeting in early January gives you that view, and it works best before tax season fills your calendar and ours.
 
@@ -123,23 +123,9 @@ The last 20 minutes decide whether the meeting changes anything. Write every dec
 
 Schedule the next check-in before you leave the room. A short quarterly review keeps the January targets alive through the busiest part of the year.
 
-## Common Questions
-
-**Who should attend the year-end business owner meeting?**
-
-Every owner or partner with a say in money decisions, plus your CPA or advisory team. If you have a spouse who co-signs loans or shares distributions, include them. A bookkeeper or property manager can join for the first segment only, when property-level numbers are being reviewed.
-
-**How long does an annual business planning meeting take?**
-
-Plan on two hours for a portfolio of up to about 15 doors, with a short break after the first hour. A single-property owner can finish in 60 to 75 minutes. Longer than two hours usually means the books were not reconciled or the packet was incomplete.
-
-**Is it too late if I wait until February?**
-
-Not too late, but less useful. Once return preparation begins, the agenda gets squeezed into filing questions. You can still set targets and a draw policy, but moves that depend on timing, such as an entity change or a spring acquisition, get harder to coordinate.
-
 ## Book your January meeting
 
-Aurora Consulting Group runs this meeting with business owners as part of our Team of 3 model: a Client Service Manager keeps the calendar and the action list, a Client Controller prepares the numbers, and a Client CFO models the targets and cash flow. Our Enrolled Agents bring IRS representation authority to the tax questions, and pricing is a fixed monthly fee with no annual contract. If you would like a partner who arrives with your numbers already organized, [book your January planning meeting](/contact) and we will find a time before busy season starts.
+Aurora Consulting Group supports business owners with this kind of planning as part of our Team of 3 model: a Client Service Manager keeps the calendar and the action list, a Client Controller prepares the numbers, and a Client CFO models the targets and cash flow. Our Enrolled Agents bring IRS representation authority to the tax questions, and pricing is a fixed monthly fee with no annual contract. If you would like a partner who arrives with your numbers already organized, [book your January planning meeting](/contact) and we will find a time before busy season starts.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
@@ -148,7 +134,7 @@ Aurora Consulting Group runs this meeting with business owners as part of our Te
 A: Every owner or partner with a say in financial decisions, along with your accounting and advisory team. If a spouse shares in decisions about pay or financing, include them too. A bookkeeper or operations lead can join for the review segment, when the detailed numbers are discussed.
 
 **Q: How long does an annual business planning meeting take?**
-A: Plan on about two hours with a short break after the first hour. A simpler business may finish in less time. If the meeting runs much longer, it is often because the books were not yet reconciled or the packet was missing a few items, which is easy to fix next year.
+A: Plan on about two hours with a short break after the first hour. A simpler business may finish in less time. If the meeting runs much longer, it is often because the books were not yet reconciled or the packet was missing a few items, which can be planned for next year.
 
 **Q: When is the best time to hold a year-end planning meeting?**
 A: Early January works well because the prior year is closed and the new year is still open. Decisions you make then can still shape results. Federal deadlines also fall in January, so check current dates on IRS.gov. Meeting later is still helpful, though timing-sensitive choices get harder to coordinate.
