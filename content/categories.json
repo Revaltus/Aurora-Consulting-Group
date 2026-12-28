@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "c-d4b912",
+      "name": "Real Estate Investors",
+      "slug": "real-estate-investors"
+    },
+    {
+      "id": "c-1401e9",
+      "name": "Real Estate Brokers",
+      "slug": "real-estate-brokers"
+    },
+    {
+      "id": "c-6f26e8",
+      "name": "Contractors",
+      "slug": "contractors"
+    },
+    {
+      "id": "c-deefc8",
+      "name": "Business-to-Business Service Providers",
+      "slug": "business-to-business-service-providers"
+    },
+    {
+      "id": "c-ab2c96",
+      "name": "Multi-State / Multi-Entity Businesses",
+      "slug": "multi-state-multi-entity-businesses"
+    }
+  ]
+}
